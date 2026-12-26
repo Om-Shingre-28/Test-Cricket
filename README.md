@@ -16,7 +16,7 @@ Raw career totals (such as total runs or matches played) heavily favor players w
 ### Page 1: Executive Overview
 *High-level career benchmarks, batting averages, milestone breakdowns, and failure rates filtered interactively by **Nationality** and **Debut Year (1877–2019)**.*
 
-![Executive Overview](https://github.com/omshingre82-ux/Test-Cricket/blob/main/Executive%20Overview.png))
+![Executive Overview](https://github.com/omshingre82-ux/Test-Cricket/blob/main/Executive%20Overview.png)
 
 **Visuals Included:**
 * **KPI Cards:** `Most Runs`, `Highest Individual Score`, `Highest Average (20+ Inns)`, and `Most Not Outs`.
@@ -30,7 +30,7 @@ Raw career totals (such as total runs or matches played) heavily favor players w
 ### Page 2: Efficiency & Conversion
 *Analytical deep-dive into scoring efficiency, risk-reward consistency, and century conversion among elite batting cohorts.*
 
-![Efficiency & Conversion]([images/page2_efficiency.png](https://github.com/omshingre82-ux/Test-Cricket/blob/main/Efficiency%20%26%20Conversion.png))
+![Efficiency & Conversion](https://github.com/omshingre82-ux/Test-Cricket/blob/main/Efficiency%20%26%20Conversion.png)
 
 **Visuals Included:**
 * **Milestone vs. Ducks Rate (Top 5 Century-Makers):** Clustered comparison of 50+ scoring consistency against duck failure risk.
