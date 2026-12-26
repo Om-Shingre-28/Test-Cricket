@@ -16,7 +16,7 @@ Raw career totals (such as total runs or matches played) heavily favor players w
 ### Page 1: Executive Overview
 *High-level career benchmarks, batting averages, milestone breakdowns, and failure rates filtered interactively by **Nationality** and **Debut Year (1877–2019)**.*
 
-![Executive Overview](images/page1_overview.png)
+![Executive Overview]([images/page1_overview.png](https://github.com/omshingre82-ux/Test-Cricket/blob/main/Executive%20Overview.png))
 
 **Visuals Included:**
 * **KPI Cards:** `Most Runs`, `Highest Individual Score`, `Highest Average (20+ Inns)`, and `Most Not Outs`.
