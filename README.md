@@ -95,8 +95,8 @@ DIVIDE(SUM('TestBatting'[Runs]), SUM('TestBatting'[Inns]), 0)
 ├── data/
 │   └── test_batting_data.csv      # Raw dataset (1877–2019)
 ├── images/
-│   ├── page1_overview.png         # Screenshot of Page 1 (Executive Overview)
-│   └── page2_efficiency.png       # Screenshot of Page 2 (Efficiency & Conversion)
+│   ├── Executive_overview.png         # Screenshot of Page 1 (Executive Overview)
+│   └── longitivity_vs_efficiency.png       # Screenshot of Page 2 (Efficiency & Conversion)
 ├── Test_Cricket_Analytics.pbix    # Interactive Power BI report
 ├── Test_Cricket_Report.pdf        # Exported static PDF report
 └── README.md                      # Project documentation
