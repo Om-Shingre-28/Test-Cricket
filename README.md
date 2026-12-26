@@ -92,11 +92,12 @@ DIVIDE(SUM('TestBatting'[Runs]), SUM('TestBatting'[Inns]), 0)
 
 ## Repository Structure
 ```text
-├── CRICKET.pbix                  # Interactive Power BI report
 ├── Executive Overview.png        # Screenshot of Page 1
 ├── Efficiency & Conversion.png   # Screenshot of Page 2
-├── Test_Cricket_Report.pdf       # Exported static report
-└── README.md                     # Project documentation
+├── README.md                     # Project documentation
+├── Test_Cricket_Dashboard.pbix   # Interactive Power BI report
+└── Test_Cricket_Report.pdf       # Exported static report
+
 ```
 
 ## Tools Used
