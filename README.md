@@ -92,14 +92,11 @@ DIVIDE(SUM('TestBatting'[Runs]), SUM('TestBatting'[Inns]), 0)
 
 ## Repository Structure
 ```text
-├── data/
-│   └── test_batting_data.csv      # Raw dataset (1877–2019)
-├── images/
-│   ├── Executive_overview.png         # Screenshot of Page 1 (Executive Overview)
-│   └── longitivity_vs_efficiency.png       # Screenshot of Page 2 (Efficiency & Conversion)
-├── Test_Cricket_Analytics.pbix    # Interactive Power BI report
-├── Test_Cricket_Report.pdf        # Exported static PDF report
-└── README.md                      # Project documentation
+├── CRICKET.pbix                  # Interactive Power BI report
+├── Executive Overview.png        # Screenshot of Page 1
+├── Efficiency & Conversion.png   # Screenshot of Page 2
+├── Test_Cricket_Report.pdf       # Exported static report
+└── README.md                     # Project documentation
 ```
 
 ## Tools Used
