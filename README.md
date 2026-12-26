@@ -30,7 +30,7 @@ Raw career totals (such as total runs or matches played) heavily favor players w
 ### Page 2: Efficiency & Conversion
 *Analytical deep-dive into scoring efficiency, risk-reward consistency, and century conversion among elite batting cohorts.*
 
-![Efficiency & Conversion](images/page2_efficiency.png)
+![Efficiency & Conversion]([images/page2_efficiency.png](https://github.com/omshingre82-ux/Test-Cricket/blob/main/Efficiency%20%26%20Conversion.png))
 
 **Visuals Included:**
 * **Milestone vs. Ducks Rate (Top 5 Century-Makers):** Clustered comparison of 50+ scoring consistency against duck failure risk.
