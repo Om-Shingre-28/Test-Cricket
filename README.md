@@ -19,10 +19,10 @@ Raw career totals (such as total runs or matches played) heavily favor players w
 ![Executive Overview](https://github.com/omshingre82-ux/Test-Cricket/blob/main/Executive%20Overview.png)
 
 **Visuals Included:**
-* **KPI Cards:** `Most Runs`, `Highest Individual Score`, `Highest Average (20+ Inns)`, and `Most Not Outs`.
+* **KPI Cards:** `Most Runs`, `Highest Individual Score`, `Highest Average (50+ Inns)`, and `Most Not Outs`.
 * **50s vs. 100s Breakdown (Top 5 Century-Makers):** Stacked column comparison of half-centuries and centuries.
 * **Ducks Rate (Top 10 by Innings Played):** Tabular breakdown of matches, innings, ducks, and ducks rate among the most experienced batters.
-* **Top 5 Batting Averages (Min. 20 Innings):** Horizontal bar chart ranking peak career averages with sample-size qualification.
+* **Top 5 Batting Averages (Min. 50 Innings):** Horizontal bar chart ranking peak career averages with sample-size qualification.
 * **All-Time Run Leaders (Top 10 by Total Runs):** Overall career volume leaders.
 
 ---
@@ -51,7 +51,7 @@ Raw career totals (such as total runs or matches played) heavily favor players w
 To prevent small-sample outliers (e.g., 1-match players) and tailender bowlers from distorting rate-based batting metrics, explicit cohort filters were applied and surfaced directly in visual titles:
 
 * **Global Slicers:** Interactive filtering by `Nationality` (12 ICC Test Nations) and `Debut Year` (1877–2019).
-* **Batting Average Qualification:** Evaluated using `[Weighted Batting Avg]` with a minimum threshold of **20+ Innings (`Inns >= 20`)**, ensuring statistical validity across both established and newer Test nations (such as AFG and IRE).
+* **Batting Average Qualification:** Evaluated using `[Weighted Batting Avg]` with a minimum threshold of **50+ Innings (`Inns >= 50`)**
 * **Ducks Rate Cohort:** Filtered to the **Top 10 by Innings Played** to evaluate batting failure rates among high-longevity batters rather than specialist bowlers.
 * **Efficiency & Reliability Cohorts:** Scoped to **Top 10 Run-Scorers** (for `Runs vs. Average` and `Runs Per Innings`) and **Top 5 / Top 10 Century-Makers** (for `Milestone vs. Ducks Rate` and `Century Conversion Rate`).
 
